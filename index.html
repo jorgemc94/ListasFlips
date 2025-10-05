@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T4P</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" href="image/logo.jpg" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <button id="addBtn">Add</button>
+        <button id="deleteBtn">Delete Table</button>
+    </header>
+    
+    <main>
+        <div class="text">
+            <label for="date" id="text" class="label__text">LISTA DE FLIPS:</label>
+            <input type="date" id="date" class="date"/>
+        </div>
+        <table border="1" id="flipsTable">
+            <thead>
+                <tr>
+                    <th>Jugador</th>
+                    <th>Compra</th>
+                    <th>Venta</th>
+                    <th>PAT</th>
+                    <th>% Beneficio</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </main>
+
+    <div id="popup">
+        <div>
+            <h3>Agregar/Editar jugador</h3>
+            <input type="text" id="player" placeholder="Jugador"/>
+            <input type="number" id="buyPrice" placeholder="Compra"/>
+            <input type="number" id="sellPrice" placeholder="Venta"/>
+            <button id="saveBtn">Guardar</button>
+            <button id="cancelBtn">Cancelar</button>
+        </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
